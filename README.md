@@ -4,11 +4,12 @@
 <br>
 
 - I'm currently working as **Global Practice Leader** at Ingram Micro
-- Worked as Solutions Architect at **AWS** and **Microsoft**
-- I'm currently learning **Agentic AI development**
-- Ask me about **Data and AI on Azure**
+- Former Solutions Architect at **AWS** and **Microsoft**
+- Building and learning Agentic AI, AI agents, and multi-agent solutions
+- Focused on Azure AI, Microsoft Foundry, Microsoft Fabric, Microsoft 365 Copilot, and Copilot Studio
+- Ask me about Data, AI, Agentic AI, and Azure architecture
 - How to reach me: **regis.gimenis@gmail.com**
-- LinkedIn Profile: **[Regis Gimenis LinkedIn](https://www.linkedin.com/in/regisgimenis)**
+- **[LinkedIn](https://www.linkedin.com/in/regisgimenis)**
 
 ---
 
