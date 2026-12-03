@@ -23,5 +23,5 @@
 | ![Fundamentals](https://img.shields.io/badge/Fundamentals-green) | Microsoft Azure AI Fundamentals | ✅ Completed |
 | ![Fundamentals](https://img.shields.io/badge/Fundamentals-green) | Microsoft Azure Data Fundamentals | ✅ Completed |
 | ![Fundamentals](https://img.shields.io/badge/Fundamentals-green) | Microsoft Azure Fundamentals | ✅ Completed |
-| ![Associate](https://img.shields.io/badge/Associate-orange) | GitHub Copilot | 🔄 In Progress |
+| ![Associate](https://img.shields.io/badge/Associate-orange) | GitHub Copilot | ✅ Completed |
 | ![Expert](https://img.shields.io/badge/Expert-blue) | Frontier Transformation Engineer | 🔄 In Progress |
